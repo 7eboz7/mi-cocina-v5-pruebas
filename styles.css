@@ -3,3 +3,18 @@
 .checkline{display:flex;align-items:center;gap:8px;font-size:12px;color:#4d5c52;margin:10px 0}.checkline input{width:auto}
 .history-group{border:1px solid #e2eae4;border-radius:13px;margin:9px 0;overflow:hidden}.history-group summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px;background:#f3f7f4;cursor:pointer}.history-group summary::-webkit-details-marker{display:none}.history-group summary b{font-size:13px}.history-group summary small{display:block;font-size:10px;color:#728077;margin-top:3px}.history-group summary strong{font-size:14px;color:#176b45;white-space:nowrap}.history-group .history-entry{border:0;border-top:1px solid #edf1ee;border-radius:0;margin:0}
 .status.manual{background:#edf1f8;color:#4f6280}
+
+/* Tema nocturno aprobado: alto contraste y controles compactos */
+:root{color-scheme:dark;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#e8edf0;background:#080b0d}
+body{background:#080b0d;color:#e8edf0}
+.app{background:#101518;border-color:#263238;box-shadow:0 8px 32px #0008}
+.top p,.muted,.eyebrow,.progress-wrap,.category-head em,.shop-item small,footer{color:#9aa8ad}
+.icon-btn,.square,.secondary,.filters button,.category-head,.shop-item-head>button:first-child,.status-buttons button{background:#182126;border-color:#34434a;color:#dce5e8}
+.nav{border-color:#263238}.nav button{color:#a0adb2}.nav button.active{background:#20352f;color:#78d6a6}
+.card,.category,.shop-item,.history-group,.report-card{background:#151d21;border-color:#2c3a40;color:#e7edef}
+input,select,textarea{background:#0d1316!important;border-color:#35444b!important;color:#edf3f5!important}
+.product,.history-entry{border-color:#29363b}
+.product-name,.shop-item strong,.history-entry h4{color:#edf3f5}
+.status.have{background:#173a2b;color:#79dfa8}.status.low{background:#493718;color:#ffd078}.status.buy{background:#481f25;color:#ff929b}.status.unset{background:#283238;color:#b9c5ca}
+.status-buttons button.sel.have{background:#1c5639;border-color:#4bb77b;color:#b9f4d0}.status-buttons button.sel.low{background:#604819;border-color:#d49a37;color:#ffe0a0}.status-buttons button.sel.buy{background:#63252d;border-color:#d65c68;color:#ffc0c5}.status-buttons button.sel.unset{background:#35434a;border-color:#87969d;color:#e3eaed}
+.primary{background:#23764e;color:#fff;border-color:#398b64}.text-btn{color:#80d9a8}.progress{background:#29383d}.progress i{background:#42b77b}.bar{background:#29383d}.bar i{background:#42b77b}
