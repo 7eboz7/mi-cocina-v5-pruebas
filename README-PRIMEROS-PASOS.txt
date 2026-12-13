@@ -1,39 +1,29 @@
-MI COCINA V5.2 — PAQUETE PWA PARA ANDROID
-=========================================
+MI COCINA · V5.2 INTEGRAL 1
 
-ARCHIVOS (todos en la raíz, sin carpetas):
-index.html, styles.css, app.js, manifest.webmanifest, sw.js,
-icon-192.png e icon-512.png.
+CONTENIDO
+- Inventario semanal con estados HAY, POCO, AGOTADO y SIN REVISAR.
+- Compras con vistas Pendientes y Comprados de la jornada.
+- Registro individual por producto, con cantidad o dinero, unidad, promoción y pago real opcional.
+- Varias tiendas dentro de una jornada; cierre con registro de dinero entregado y cambio.
+- Histórico de movimientos y reportes dentro de Reportes.
+- Presupuesto mensual básico.
+- Administración de productos, categorías y establecimientos.
+- Respaldo y restauración completa en JSON.
+- Datos guardados localmente en el navegador del dispositivo.
 
-PUBLICAR EN GITHUB PAGES
-1. Descomprime este ZIP.
-2. En el repositorio mi-cocina-v5-pruebas, sube los 7 archivos a la raíz.
-3. Si GitHub pregunta si deseas reemplazar archivos existentes, confirma.
-   No es necesario borrar primero los archivos con el mismo nombre.
-4. Conserva icon.svg si ya está en el repositorio; esta versión utiliza
-   icon-192.png e icon-512.png, por lo que icon.svg no es requerido.
-5. En Settings > Pages verifica Deploy from a branch, main y /(root).
-6. Espera a que GitHub Pages termine de publicar y abre la URL en Chrome Android.
-7. Instala desde el menú ⋮ > Instalar aplicación / Añadir a pantalla de inicio.
+INSTALACIÓN EN GITHUB PAGES
+1. Descomprime el ZIP.
+2. Sube los archivos a la raíz del repositorio de pruebas. No crees una carpeta para los iconos.
+3. Conserva juntos index.html, app.js, styles.css, sw.js, manifest.webmanifest, icon-192.png e icon-512.png.
+4. Espera a que GitHub Pages publique los cambios.
+5. En Android abre la dirección publicada, recarga y usa el menú del navegador para instalar la aplicación.
+6. Si ves la versión anterior, cierra la PWA y vuelve a abrirla después de que el nuevo service worker se active.
 
-FUNCIONES
-- Inventario con estados HAY, QUEDA POCO, AGOTADO y SIN REVISAR.
-- Compras integradas con la lista pendiente y registro por establecimiento.
-- Productos extraordinarios, cantidad o gasto por dinero, unidades y promociones.
-- Comparación de precio normal con hasta las tres compras históricas comparables.
-- Historial por jornada/establecimiento, reportes por categoría y cierre de jornada.
-- Lista maestra editable y respaldo/restauración JSON.
-- PWA con caché para abrir la interfaz sin conexión después de cargarla.
+IMPORTANTE SOBRE LOS DATOS
+- Los datos viven en el almacenamiento local del navegador; no se sincronizan entre dispositivos.
+- Descarga periódicamente el respaldo JSON desde Inventario > Administración > Respaldos de Mi Cocina.
+- Restaurar un respaldo reemplaza los datos actuales del dispositivo; conserva primero una copia si necesitas volver atrás.
+- El reinicio semanal cambia los estados del inventario, pero no borra el historial de compras.
 
-DATOS
-Los datos se guardan localmente en el navegador del dispositivo (localStorage).
-No hay cuenta, servidor ni sincronización entre dispositivos. Exporta respaldos
-periódicamente. Borrar datos del navegador o desinstalar puede hacer perderlos.
-
-NOTAS DE PRUEBA
-Esta versión conserva el almacenamiento local y no migra datos desde otra
-instalación. La comparación histórica solo se hace cuando la unidad es
-comparable (unidad, gramos, mililitros o paquete); no se infiere el contenido
-de paquetes. El cálculo es orientativo y el usuario debe verificar cantidades
- y valores pagados. El ZIP no publica automáticamente la app: debes subir los
-archivos a GitHub Pages.
+VALIDACIÓN
+Esta entrega pasó comprobación sintáctica de JavaScript y verificación estructural del paquete. Debe probarse en el teléfono antes de sustituir la versión que usas habitualmente. Los reportes de temporadas y tendencias requieren historial suficiente; no se inventan cifras cuando no existen datos.
